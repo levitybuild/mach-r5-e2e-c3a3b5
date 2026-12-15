@@ -1,0 +1,12 @@
+{
+  "appName": "Mach E2E c3a3b5",
+  "packageName": "cloud.getmach.e2ec3a3b5",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "behavior": {
+    "fullscreen": true,
+    "drawUnderStatusBar": true,
+    "defaultOrientation": "portrait",
+    "widgetCount": 0
+  }
+}
